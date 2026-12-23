@@ -1,6 +1,0 @@
-__pycache__/
-*.pyc
-.DS_Store
-Thumbs.db
-/fixed_mesh/*/Miehe_ell_*/
-/adaptive_mesh/*/Miehe_ell_*/
